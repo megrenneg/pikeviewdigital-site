@@ -18,7 +18,7 @@
 <body>
 
 <h1>Calvary Prayer — Privacy Policy</h1>
-<p class="updated">Last updated: December 8, 2026</p>
+<p class="updated">Last updated: December 15, 2026</p>
 
 <p>Calvary Prayer is a private prayer app for the congregation of Calvary Fellowship Fountain Valley (“the church,” “we,” “us”). The app is operated by the church, with Pikeview Digital as its developer. This policy explains what information the app collects, who can see it, and how you can delete it.</p>
 
@@ -38,24 +38,27 @@
   <tr><td><strong>Read and archive markers</strong> that record which requests you have read or archived.</td><td>To show unread indicators and keep your list tidy. Only you can see yours.</td></tr>
   <tr><td><strong>Notification settings and device notification tokens</strong>, including your device's time-zone identifier and offset used for quiet hours. A time zone can indicate a broad geographic region.</td><td>To send the push notifications you choose to receive and apply quiet hours.</td></tr>
   <tr><td><strong>Device integrity signals</strong> from Google Play Integrity (Android) or Apple App Attest/DeviceCheck (iOS), checked through Firebase App Check.</td><td>To make sure requests come from the genuine app and to reduce abuse. We do not use them to identify you.</td></tr>
-  <tr><td><strong>Technical diagnostic and performance data</strong> that Google’s Firebase software collects automatically, such as software versions and how the Firebase services are performing.</td><td>To keep the Firebase services working and reliable. It is collected by Google, is not linked to your identity, and is not used for advertising or tracking.</td></tr>
+  <tr><td><strong>Authentication activity logs</strong> for actions such as account registration and sign-in. These may contain account identifiers, timestamps and request information such as IP addresses.</td><td>To protect accounts, investigate abuse and troubleshoot authentication problems.</td></tr>
+  <tr><td><strong>Technical diagnostic and performance data</strong> that Google’s Firebase software collects automatically, such as software versions and how the Firebase services are performing.</td><td>To keep the Firebase services working and reliable. It is collected by Google and is not used for advertising or tracking.</td></tr>
 </table>
-<p>We do not collect your precise device location, contacts, photos or advertising identifier. The app has no advertising and no analytics or tracking service of its own, and we do not sell or rent your information.</p>
+<p>The app does not request your device's precise location, contacts, photos or advertising identifier. An IP address can indicate an approximate location. The app has no advertising and no analytics or tracking service of its own, and we do not sell or rent your information.</p>
 
 <h2>3. Who can see your information</h2>
 <ul>
   <li><strong>Approved members</strong> can see approved prayer requests and updates, the name shown on them, and how many people are praying. If you mark a request <em>anonymous</em>, other members do not see your name, and your name and account identifier are not stored on the request or on your updates to it.</li>
   <li><strong>Administrators</strong> can see the account list (name, email, phone, how you take part in the church, status), pending and rejected requests, who submitted each request, including anonymous ones, and the reports members file (including who filed them). Other members cannot see your phone number or how you take part.</li>
+  <li><strong>Authorized project operators</strong> can access authentication activity logs to secure and support the service.</li>
   <li><strong>Anonymous requests.</strong> Who submitted an anonymous request is kept in a separate record that only that member and the administrators can read. Other members cannot see it, in the app or in the underlying data. Administrators can see who submitted it, and deleting your account deletes that record (section 6). An anonymous request cannot hide anything you write in its title or description, so leave out details that identify you or others if you want it to stay anonymous.</li>
   <li><strong>Service providers</strong> that run the app for us (section 4).</li>
   <li><strong>Legal requests.</strong> We may disclose information if the law requires it.</li>
 </ul>
 
 <h2>4. Service providers</h2>
-<p>The app runs on Google Firebase (Firebase Authentication, Cloud Firestore, Cloud Functions, Cloud Messaging and App Check). Google processes your information on our behalf and under its own terms and privacy policy (<a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>). Push notifications are delivered through Google Firebase Cloud Messaging and, on iPhone, the Apple Push Notification service. Device integrity checks use Google Play Integrity and Apple App Attest/DeviceCheck. Information is processed in the United States and possibly other countries where these providers operate.</p>
+<p>The app runs on Google Firebase (Firebase Authentication with Identity Platform, Cloud Firestore, Cloud Functions, Cloud Messaging and App Check) and uses Google Cloud Logging for authentication activity. Google processes your information on our behalf and under its own terms and privacy policy (<a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>). Push notifications are delivered through Google Firebase Cloud Messaging and, on iPhone, the Apple Push Notification service. Device integrity checks use Google Play Integrity and Apple App Attest/DeviceCheck. Information is processed in the United States and possibly other countries where these providers operate.</p>
 
 <h2>5. How long we keep information</h2>
-<p>We keep your information while your account exists. Administrators may deactivate an account. A deactivated account is signed out and its data is kept until you ask for deletion or delete it yourself. Reports are kept after an administrator resolves them, so there is a record of what was reported and what was done. If you delete your account, the reports you filed are deleted and your name is removed from reports about your content.</p>
+<p>We generally keep your account and app information while your account exists. Administrators may deactivate an account. A deactivated account is signed out and its data is kept until you ask for deletion or delete it yourself. Reports are kept after an administrator resolves them, so there is a record of what was reported and what was done. If you delete your account, the reports you filed are deleted and your name is removed from reports about your content.</p>
+<p>Authentication activity logs are retained separately according to the logging service's configured retention and may remain after your account is deleted. Contact us using the address below with questions about this data or a deletion request.</p>
 
 <h2>6. Deleting your account and data</h2>
 <p>You can delete your account inside the app: <strong>My Account → Delete Account</strong>, or <strong>Delete My Account</strong> on the “Account Pending Approval” screen. You will be asked for your password. Deletion cannot be undone. When you delete your account:</p>
@@ -64,7 +67,7 @@
   <li>prayer requests of yours that were never approved (pending or rejected) are deleted, and so are the reports you filed about other people’s content;</li>
   <li>prayer requests and updates that were already published to the congregation stay, but your name is replaced with “Former member” and your account identifier is removed from them, and the same is done in any report that was filed about them. For an anonymous request, the separate record of who submitted it is deleted.</li>
 </ul>
-<p>Copies that exist in routine provider backups are removed on the provider’s normal schedule. If you cannot use the in-app option (for example, your account has been deactivated), email us at the address below and we will delete your data. If you want a published request of yours removed completely, ask an administrator or email us.</p>
+<p>Copies that exist in routine provider backups are removed on the provider’s normal schedule. If you cannot use the in-app option (for example, your account has been deactivated), email us at the address below and we will handle your deletion request as described above. If you want a published request of yours removed completely, ask an administrator or email us.</p>
 
 <h2>7. Security</h2>
 <p>Access is limited to approved accounts and enforced by server-side security rules, and data is encrypted in transit. No system is perfectly secure, so please do not share information in a request that you would not want the congregation to read.</p>
